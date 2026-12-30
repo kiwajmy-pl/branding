@@ -1,0 +1,21 @@
+/* Kiwajmy! design tokens. Generated from tokens.json by tools/build_brand.py: do not edit by hand. */
+@font-face{font-family:"Anybody";src:url("fonts/web/Anybody-Variable.woff2") format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("fonts/web/InstrumentSans-Variable.woff2") format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+:root{
+  --kolor-fiolet: #6A3DF0;
+  --kolor-zolty: #FFD23F;
+  --kolor-noc: #14183A;
+  --kolor-biel: #FFFFFF;
+  --kolor-lila: #F1EDFF;
+  --kolor-fiolet-ciemny: #4B24C4;
+  --sygnal-dobrze: #2ECC71;
+  --sygnal-zle: #EB4D4B;
+  --sygnal-braz: #CD7F32;
+  --sygnal-srebro: #C6CDD8;
+  --sygnal-zloto: #FFC828;
+  --font-tytul: "Anybody", "Arial Black", sans-serif;
+  --font-tekst: "Instrument Sans", system-ui, sans-serif;
+  --promien-maly: 12px;
+  --promien-karta: 24px;
+  --promien-pigulka: 999px;
+}

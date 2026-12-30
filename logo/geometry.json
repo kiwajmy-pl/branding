@@ -1,0 +1,25 @@
+{
+ "note": "All values are fractions of the logo width; origin is the top-left corner of the tight box.",
+ "aspect": 4.558,
+ "height": 0.2194,
+ "x_height": 0.0949,
+ "cap_height": 0.1086,
+ "baseline": 0.1813,
+ "dots": [
+  {
+   "cx": 0.1617,
+   "cy": 0.0537,
+   "r": 0.0249
+  },
+  {
+   "cx": 0.5724,
+   "cy": 0.0248,
+   "r": 0.0248
+  },
+  {
+   "cx": 0.9746,
+   "cy": 0.1799,
+   "r": 0.0245
+  }
+ ]
+}
