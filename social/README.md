@@ -13,7 +13,7 @@ W każdym katalogu README mówi, który plik gdzie wgrać.
 
 ## Zakładanie profilu krok po kroku
 
-1. Nazwa **Kiwajmy!**, identyfikator `kiwajmy`.
+1. Nazwa **Kiwajmy!**, identyfikator `kiwajmy` (na Instagramie `kiwajmy.pl`).
 2. Zdjęcie profilowe: `wspolne/profil-1080.png`.
 3. Baner lub zdjęcie w tle: YouTube i Facebook, z ich katalogów. Instagram i TikTok nie mają banera.
 4. Opis z [teksty-profili.md](teksty-profili.md).

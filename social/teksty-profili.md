@@ -7,7 +7,7 @@ Zatwierdzone 30 grudnia 2026. Limity znaków: `wymagania-platform.md`.
 | Pole | Tekst |
 |---|---|
 | Nazwa | Kiwajmy! |
-| Identyfikator | `kiwajmy` |
+| Identyfikator | `kiwajmy`, na Instagramie `kiwajmy.pl` |
 | Strona | https://kiwajmy.pl |
 | E-mail | kontakt@kiwajmy.pl |
 | Hasło | Technika piłki nożnej dla dzieci 7+ |

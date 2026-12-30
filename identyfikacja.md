@@ -245,7 +245,7 @@ Gotowe pliki są w `social/`, po jednym katalogu na platformę. Każdy katalog m
 który plik, gdzie go wgrać i jaki ma rozmiar. Wymiary i pola bezpieczne z linkami do źródeł:
 `social/wymagania-platform.md`. Nazwy, opisy profili i teksty: `social/teksty-profili.md`.
 
-- **Nazwa wszędzie ta sama:** Kiwajmy!, identyfikator `kiwajmy`.
+- **Nazwa wszędzie ta sama:** Kiwajmy!, identyfikator `kiwajmy` (na Instagramie `kiwajmy.pl`).
 - **Zdjęcie profilowe wszędzie to samo:** znak „K!” na fiolecie (`social/wspolne/profil-1080.png`).
   Platformy przycinają je do koła; znak jest na to przygotowany.
 - **Baner i okładka:** tło fiolet z ledwie widocznymi liniami boiska, logo w wersji jasnej, jedno
