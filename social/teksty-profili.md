@@ -1,6 +1,6 @@
 # Teksty do profili
 
-Wersja robocza. Limity znaków: `wymagania-platform.md`.
+Zatwierdzone 30 grudnia 2026. Limity znaków: `wymagania-platform.md`.
 
 ## Wspólne
 
@@ -8,7 +8,8 @@ Wersja robocza. Limity znaków: `wymagania-platform.md`.
 |---|---|
 | Nazwa | Kiwajmy! |
 | Identyfikator | `kiwajmy` |
-| Strona | https://kiwajmy.pl (link dodać po uruchomieniu strony) |
+| Strona | https://kiwajmy.pl |
+| E-mail | kontakt@kiwajmy.pl |
 | Hasło | Technika piłki nożnej dla dzieci 7+ |
 
 ## YouTube: opis kanału
